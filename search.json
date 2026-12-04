@@ -1,0 +1,107 @@
+[
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "My research interests lie at the intersection of AI safety, interpretability and the reliability of machine learning systems. I am particularly interested in understanding how methodological choices influence our assessment of AI behaviour."
+  },
+  {
+    "objectID": "research.html#research-experience",
+    "href": "research.html#research-experience",
+    "title": "Research",
+    "section": "Research Experience",
+    "text": "Research Experience\n\nExplainable AI in Medical Imaging\nAir University | Neuroimaging Research Group\nMy work involved investigating the reliability of attribution methods for pulmonary nodule classification.\nResearch contributions:\n\nImplementation of Integrated Gradients from scratch using PyTorch.\nInvestigation of baseline sensitivity.\nAnalysis of integration-step convergence.\nGeneration and analysis of attribution maps.\nContribution to localisation comparisons with Grad-CAM.\n\n\n\nExplainable AI for Medical Decision-Making\nGIK Institute | Faculty-supervised research\nExploring explainability and interpretability in machine learning systems for medical applications."
+  },
+  {
+    "objectID": "research.html#ongoing-research-initiatives",
+    "href": "research.html#ongoing-research-initiatives",
+    "title": "Research",
+    "section": "Ongoing Research Initiatives",
+    "text": "Ongoing Research Initiatives\n\nRobustness of AI Safety Evaluations\nAI Safety & Governance Stream | Microsoft Club GIKI\nProposed research investigating how changes in evaluation design influence AI safety assessment.\nPotential research directions:\n\nPrompt sensitivity\nEvaluator and judge sensitivity\nBenchmark robustness\nCross-model comparisons\n\nStatus: Research planning\nProject repository"
+  },
+  {
+    "objectID": "research.html#research-outputs",
+    "href": "research.html#research-outputs",
+    "title": "Research",
+    "section": "Research Outputs",
+    "text": "Research Outputs\nResearch reports, experimental findings and reproducible implementations will be added here as they become available for public release."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Shajia Ali Anwar",
+    "section": "",
+    "text": "I am a Data Science undergraduate at Ghulam Ishaq Khan Institute of Engineering Sciences and Technology (GIKI), Pakistan, with research interests in technical AI safety, interpretability, AI evaluations and governance.\nMy research experience includes explainable AI in medical imaging, particularly investigating the reliability and sensitivity of attribution methods. I am interested in how technical evaluations can inform the safe and responsible deployment of AI systems.\nI also lead the AI Safety & Governance Stream at Microsoft Club GIKI, an initiative focused on making AI safety research accessible to undergraduate students through interactive sessions, practical exercises and collaborative research."
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Shajia Ali Anwar",
+    "section": "",
+    "text": "I am a Data Science undergraduate at Ghulam Ishaq Khan Institute of Engineering Sciences and Technology (GIKI), Pakistan, with research interests in technical AI safety, interpretability, AI evaluations and governance.\nMy research experience includes explainable AI in medical imaging, particularly investigating the reliability and sensitivity of attribution methods. I am interested in how technical evaluations can inform the safe and responsible deployment of AI systems.\nI also lead the AI Safety & Governance Stream at Microsoft Club GIKI, an initiative focused on making AI safety research accessible to undergraduate students through interactive sessions, practical exercises and collaborative research."
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Shajia Ali Anwar",
+    "section": "Research Interests",
+    "text": "Research Interests\n\nTechnical AI safety and alignment\nAI evaluations and benchmark robustness\nExplainable AI and interpretability\nFrontier AI governance\nReliability of machine learning systems"
+  },
+  {
+    "objectID": "index.html#selected-work",
+    "href": "index.html#selected-work",
+    "title": "Shajia Ali Anwar",
+    "section": "Selected Work",
+    "text": "Selected Work\n\nExplainable AI in Medical Imaging\nInvestigating attribution methods, including Integrated Gradients and Grad-CAM, with a focus on their reliability and localisation performance.\n\n\nAI Safety & Governance Stream\nAn open learning and research initiative exploring AI alignment, evaluations, specification gaming and governance.\nExplore the initiative on GitHub"
+  },
+  {
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Writing",
+    "section": "",
+    "text": "I write about technical AI safety, interpretability, AI evaluations and governance, with a particular interest in the reliability of the methods we use to understand and assess AI systems.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Download CV (PDF)"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "A selection of my technical projects and independent initiatives across artificial intelligence, machine learning and data science."
+  },
+  {
+    "objectID": "projects.html#ai-safety-governance-stream",
+    "href": "projects.html#ai-safety-governance-stream",
+    "title": "Projects",
+    "section": "AI Safety & Governance Stream",
+    "text": "AI Safety & Governance Stream\nAI Safety Education | Research | Leadership\nAn open learning and collaborative research initiative at Microsoft Club GIKI.\nThe initiative combines conceptual discussions, practical implementations and research-oriented activities exploring AI safety, alignment and evaluations.\nGitHub Repository\nPractical Exercise on Reward Hacking"
+  },
+  {
+    "objectID": "projects.html#bookbuddy",
+    "href": "projects.html#bookbuddy",
+    "title": "Projects",
+    "section": "BookBuddy",
+    "text": "BookBuddy\nAgentic AI | Google ADK | Gemini\nA multi-agent book recommendation system incorporating preference profiling, search, agent orchestration and memory to generate personalised recommendations."
+  },
+  {
+    "objectID": "projects.html#meme-caption-generation",
+    "href": "projects.html#meme-caption-generation",
+    "title": "Projects",
+    "section": "Meme Caption Generation",
+    "text": "Meme Caption Generation\nLLMs | Fine-tuning | Hugging Face | PEFT\nAn experimental project comparing baseline, prompt-engineered and dataset fine-tuned approaches to meme caption generation using a Mistral language model."
+  },
+  {
+    "objectID": "projects.html#avero",
+    "href": "projects.html#avero",
+    "title": "Projects",
+    "section": "Avero",
+    "text": "Avero\nAI Safety | Safety-aware System Design\nA collaborative hackathon project incorporating deterministic safety rules for handling hazardous situations when model outputs are invalid or unavailable."
+  }
+]
