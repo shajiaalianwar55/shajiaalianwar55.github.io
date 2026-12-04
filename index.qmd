@@ -1,0 +1,49 @@
+
+---
+title: "Shajia Ali Anwar"
+subtitle: "Data Science Undergraduate | AI Safety & Interpretability"
+image: profile.png
+toc: false
+
+about:
+  template: trestles
+  image-width: 16em
+  image-shape: rounded
+  image-alt: "Profile portrait of Shajia Ali Anwar"
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/shajiaalianwar55
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/shajiaalianwar/
+---
+
+## About Me
+
+I am a Data Science undergraduate at Ghulam Ishaq Khan Institute of Engineering Sciences and Technology (GIKI), Pakistan, with research interests in technical AI safety, interpretability, AI evaluations and governance.
+
+My research experience includes explainable AI in medical imaging, particularly investigating the reliability and sensitivity of attribution methods. I am interested in how technical evaluations can inform the safe and responsible deployment of AI systems.
+
+I also lead the AI Safety & Governance Stream at Microsoft Club GIKI, an initiative focused on making AI safety research accessible to undergraduate students through interactive sessions, practical exercises and collaborative research.
+
+## Research Interests
+
+- Technical AI safety and alignment
+- AI evaluations and benchmark robustness
+- Explainable AI and interpretability
+- Frontier AI governance
+- Reliability of machine learning systems
+
+## Selected Work
+
+### Explainable AI in Medical Imaging
+
+Investigating attribution methods, including Integrated Gradients and Grad-CAM, with a focus on their reliability and localisation performance.
+
+### AI Safety & Governance Stream
+
+An open learning and research initiative exploring AI alignment, evaluations, specification gaming and governance.
+
+[Explore the initiative on GitHub](https://github.com/shajiaalianwar55/ai-safety-and-governance)
+

@@ -1,0 +1,36 @@
+project:
+  type: website
+
+website:
+  title: "Shajia Ali Anwar"
+  description: "Research, technical writing and projects in AI safety, interpretability, evaluations and governance."
+  site-url: https://shajiaalianwar55.github.io
+
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: blog.qmd
+        text: Writing
+      - href: projects.qmd
+        text: Projects
+      - href: cv.qmd
+        text: CV
+
+    right:
+      - icon: github
+        href: https://github.com/shajiaalianwar55
+      - icon: linkedin
+        href: https://www.linkedin.com/in/shajiaalianwar/
+
+  page-footer:
+    left: "© Shajia Ali Anwar"
+    right: "Built with Quarto"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true

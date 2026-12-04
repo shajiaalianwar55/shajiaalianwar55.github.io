@@ -1,0 +1,18 @@
+
+---
+title: "Writing"
+subtitle: "Technical articles, research notes and independent investigations"
+toc: false
+
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: false
+  filter-ui: true
+
+page-layout: full
+---
+
+I write about technical AI safety, interpretability, AI evaluations and governance, with a particular interest in the reliability of the methods we use to understand and assess AI systems.

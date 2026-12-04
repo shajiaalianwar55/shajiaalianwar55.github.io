@@ -1,0 +1,60 @@
+/* General typography */
+body {
+  font-family: "Inter", "Segoe UI", sans-serif;
+  color: #263344;
+  line-height: 1.75;
+}
+
+/* Navigation */
+.navbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.navbar-brand {
+  font-weight: 600;
+  color: #172554;
+}
+
+.navbar .nav-link {
+  color: #475569;
+}
+
+/* Headings */
+h1, h2, h3 {
+  color: #172554;
+  font-weight: 600;
+}
+
+h2 {
+  margin-top: 2rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+/* Links */
+a {
+  color: #2457a7;
+}
+
+/* Profile photograph */
+.about-image {
+  border-radius: 8px;
+}
+
+/* Profile description */
+.subtitle {
+  color: #64748b;
+  font-size: 1rem;
+}
+
+/* Social links */
+.about-link {
+  border-radius: 5px !important;
+}
+
+/* Footer */
+.nav-footer {
+  font-size: 0.85rem;
+  color: #64748b;
+}

@@ -1,0 +1,52 @@
+
+---
+title: "Research"
+toc: true
+---
+
+My research interests lie at the intersection of AI safety, interpretability and the reliability of machine learning systems. I am particularly interested in understanding how methodological choices influence our assessment of AI behaviour.
+
+## Research Experience
+
+### Explainable AI in Medical Imaging
+
+**Air University | Neuroimaging Research Group**
+
+My work involved investigating the reliability of attribution methods for pulmonary nodule classification.
+
+Research contributions:
+
+- Implementation of Integrated Gradients from scratch using PyTorch.
+- Investigation of baseline sensitivity.
+- Analysis of integration-step convergence.
+- Generation and analysis of attribution maps.
+- Contribution to localisation comparisons with Grad-CAM.
+
+### Explainable AI for Medical Decision-Making
+
+**GIK Institute | Faculty-supervised research**
+
+Exploring explainability and interpretability in machine learning systems for medical applications.
+
+## Ongoing Research Initiatives
+
+### Robustness of AI Safety Evaluations
+
+**AI Safety & Governance Stream | Microsoft Club GIKI**
+
+Proposed research investigating how changes in evaluation design influence AI safety assessment.
+
+Potential research directions:
+
+- Prompt sensitivity
+- Evaluator and judge sensitivity
+- Benchmark robustness
+- Cross-model comparisons
+
+**Status:** Research planning
+
+[Project repository](https://github.com/shajiaalianwar55/ai-safety-and-governance)
+
+## Research Outputs
+
+Research reports, experimental findings and reproducible implementations will be added here as they become available for public release.

@@ -1,0 +1,37 @@
+
+---
+title: "Projects"
+toc: true
+---
+
+A selection of my technical projects and independent initiatives across artificial intelligence, machine learning and data science.
+
+## AI Safety & Governance Stream
+
+**AI Safety Education | Research | Leadership**
+
+An open learning and collaborative research initiative at Microsoft Club GIKI.
+
+The initiative combines conceptual discussions, practical implementations and research-oriented activities exploring AI safety, alignment and evaluations.
+
+[GitHub Repository](https://github.com/shajiaalianwar55/ai-safety-and-governance)
+
+[Practical Exercise on Reward Hacking](https://www.kaggle.com/code/shajiaalianwar/ai-safety-practical-1-simulating-reward-hacking)
+
+## BookBuddy
+
+**Agentic AI | Google ADK | Gemini**
+
+A multi-agent book recommendation system incorporating preference profiling, search, agent orchestration and memory to generate personalised recommendations.
+
+## Meme Caption Generation
+
+**LLMs | Fine-tuning | Hugging Face | PEFT**
+
+An experimental project comparing baseline, prompt-engineered and dataset fine-tuned approaches to meme caption generation using a Mistral language model.
+
+## Avero
+
+**AI Safety | Safety-aware System Design**
+
+A collaborative hackathon project incorporating deterministic safety rules for handling hazardous situations when model outputs are invalid or unavailable.
